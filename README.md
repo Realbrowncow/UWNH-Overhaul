@@ -1,6 +1,24 @@
 # UWNH Overhaul — Uncharted Waters: New Horizons
 
-## Latest experimental editor — 23 November 2026
+## Latest public downloads — Test59e / Overhaul Studio Rev AI (29 November 2026)
+
+**Test59e is the approved US SNES overhaul ROM baseline.** The following three downloads contain **no complete commercial ROM** and require your own unmodified US SNES game image. They are preserved beside all earlier releases.
+
+1. **[Easy Offline Upgrader (recommended for players)](releases/UWNH_Test59e_Easy_Offline_Upgrader_ROM_FREE_READY_2026-11-29.zip)** — open the HTML locally and convert your own verified clean US ROM to Test59e without a patcher.
+2. **[Cumulative Test59e IPS (advanced users)](releases/UWNH_Test59e_Cumulative_IPS_ROM_FREE.zip)** — applies to the *exact original, headerless US ROM*, not Test56q, Test58c30, or other modified versions.
+3. **[Overhaul Studio Beta 6.0 Rev AI (ROM-free editor)](releases/UWNH_Overhaul_Studio_Beta_6_0_Rev_AI_ROM_FREE.zip)** — offline editor for a verified Test59e ROM; this beta has browser/static QA and still needs broad gameplay testing of arbitrary edits.
+
+[**Test59e install guide and fingerprints**](docs/test59e-release-and-installation-2026-11-29.md).
+
+**Input SHA-256** (unmodified 2 MiB US ROM): `64bc4707f422661a66618088887e2363a5f896ea683c58984fffd96dd21ab5f0`. **Test59e output SHA-256** (4 MiB): `bb2de3056027bce34398080335d95076c50502aa10da4e746486dfa40eac86ab`.
+
+**Gameplay checks:** The project owner confirmed that the Easy Upgrader conversion works and that paid stat training, guild quests and debt collection function in the upgraded ROM. This does not imply every campaign or arbitrary editor modification is verified.
+
+**Attribution:** Ken Chee (Realbrowncow) leads development; **erich121** created ten-ship manual naval control (SELECT switches companions between AUTO ON/OFF; A dismisses message), and **Gilmok** developed UWNHRando map research. This is an unofficial fan mod, not an official Koei release.
+
+---
+
+## Earlier editor release — 23 November 2026
 
 **UWNH Overhaul Studio Beta 6.0 Rev AB** targets the authoritative **Test57b5d** mod ROM. It adds a unified 25-ship editor, a guarded seven-cannon editor, 120-navigator starting stats, limited-palette PNG portraits, trade and map controls, plus ROM/IPS export and a clean-US-ROM upgrade path. **Static tests passed; new controls are not fully gameplay-tested.** No game ROM is distributed.
 
@@ -37,7 +55,7 @@ This repository describes research and original patch-making methods. **It does 
 
 **Game-tested** means a named screenshot/test confirmed that *particular* action. **Static-tested** means bytes, source tables, checksum or patch roundtrip checked. **Not yet tested** is not a failure. We deliberately retain those labels at feature level.
 
-## Current public build: UWNH Overhaul Test56q (experimental)
+## Earlier public build: UWNH Overhaul Test56q (experimental)
 
 **Test56q** is the latest public experimental build (20 November 2026). It incorporates the earlier world, ship, economy, character, discovery-dialogue and ship-resale experiments, plus further town-NPC dialogue changes. The **Jepara capital duel warning** and **Onim exclusive-goods dialogue** passed targeted gameplay checks; the full 100-port and full-game regression remain outstanding.
 
