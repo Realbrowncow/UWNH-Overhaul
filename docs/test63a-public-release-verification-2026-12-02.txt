@@ -1,0 +1,12 @@
+Test63a / Rev AK public package verification — 2026-12-02
+
+PASS: approved ROM-free editor SHA-256 matches prior audit. Seed and private ROM bundle fields empty. Both embedded IPS SHA-256 hashes match locked constants. Cumulative patch preserves ordered records and final 4 MiB size. Three synthetic-input equivalence checks pass. All ZIP integrity tests pass; no standalone commercial ROM files in packages.
+PASS: new Easy Upgrader HTML loads via Chromium set_content; parser produces 4 MiB, invalid size rejected, no page errors. Node WebCrypto tests confirm both patch hashes and rejection of incorrect 2 MiB source.
+LIMIT: browser direct file navigation blocked by environment administrator, and set_content is not a secure context; full browser hash/download flow not tested. Exact clean original ROM was not available for fresh end-to-end verification. No new emulator gameplay performed.
+
+SHA-256 of ZIPs:
+5bad6c76044789e1160ddffff67cbfd2d2eccce19e1ff7a71cc421718b83e448  UWNH_Test63a_Easy_Offline_Upgrader_ROM_FREE.zip
+3d6102d288918de6690c96941b64ffb0d720d2b1a7d6e933e530cf25d2c2ef88  UWNH_Test63a_Cumulative_IPS_ROM_FREE.zip
+d23eddc0d4f0cc7c5b3f476a19e4b59f4d8c74bf444858b48e4b91981b27f017  UWNH_Overhaul_Studio_Beta_6_0_Rev_AK_Test63a_ROM_FREE.zip
+
+Owner confirmation, 2 December 2026: New ROM creation/export produced Test63a correctly; game works. This is owner-reported gameplay verification, not a new emulator run by the packaging assistant.
